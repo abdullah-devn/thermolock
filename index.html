@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THERMOLOCK — مواد العزل والبناء المتطورة | موريتانيا</title>
+<meta name="description" content="THERMOLOCK — مادة عزل ثورية: حراري، مائي، صوتي، وناري في منتج واحد. من مواد طبيعية، سهلة التطبيق، معتمدة عالمياً. نواكشوط، موريتانيا.">
+<meta name="theme-color" content="#0E3A5F">
+<meta property="og:title" content="THERMOLOCK — مواد العزل والبناء المتطورة">
+<meta property="og:description" content="عزل حراري ومائي وصوتي وناري في منتج واحد. الحل الأمثل لبناء المستقبل.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --navy:#0E3A5F;--navy-d:#082942;--blue:#1B6CA8;--blue-l:#E8F1F8;
+  --steel:#5B7C99;--red:#C8102E;--amber:#F2A900;
+  --w:#fff;--bg:#F4F6F8;--dk:#16202B;--gr:#5E6B78;--bd:#DCE3E9;
+}
+html{scroll-behavior:smooth;scroll-padding-top:74px}
+body{font-family:'Tajawal',sans-serif;background:var(--bg);color:var(--dk);font-size:16px;line-height:1.7;overflow-x:hidden}
+img{display:block;width:100%}
+a{text-decoration:none;color:inherit}
+svg{display:inline-block;vertical-align:middle}
+
+/* NAV */
+nav{position:fixed;top:0;right:0;left:0;z-index:999;background:rgba(255,255,255,.97);backdrop-filter:blur(12px);border-bottom:2px solid var(--blue-l);height:64px;display:flex;align-items:center;padding:0 16px;justify-content:space-between;box-shadow:0 2px 14px rgba(14,58,95,.08)}
+.logo{display:flex;align-items:center;gap:10px}
+.logo-mark{width:42px;height:42px;border-radius:9px;background:linear-gradient(135deg,var(--navy),var(--blue));display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.logo-mark svg{width:24px;height:24px;stroke:#fff;fill:none;stroke-width:2}
+.logo-name{font-size:18px;font-weight:900;color:var(--navy);line-height:1;letter-spacing:.5px}
+.logo-sub{font-size:10px;color:var(--gr);margin-top:2px;letter-spacing:1px}
+.nav-controls{display:flex;align-items:center;gap:10px}
+.lang-btn{background:var(--blue-l);color:var(--navy);border:1.5px solid rgba(27,108,168,.2);border-radius:50px;padding:7px 14px;font-family:'Tajawal',sans-serif;font-size:14px;font-weight:800;cursor:pointer}
+.menu-btn{background:none;border:none;color:var(--navy);cursor:pointer;display:flex;align-items:center;padding:4px}
+
+/* DRAWER */
+.drawer-overlay{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:1000;opacity:0;visibility:hidden;transition:.3s}
+.drawer-overlay.open{opacity:1;visibility:visible}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:300px;max-width:85%;background:var(--navy-d);z-index:1001;transform:translateX(100%);transition:transform .35s ease;overflow-y:auto;padding:24px 22px;display:flex;flex-direction:column}
+.drawer.open{transform:translateX(0)}
+.drawer-close{align-self:flex-start;background:none;border:none;color:rgba(255,255,255,.6);cursor:pointer;padding:4px;margin-bottom:24px}
+.drawer-close svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round}
+.drawer-brand{text-align:center;margin-bottom:28px;padding-bottom:22px;border-bottom:1px solid rgba(255,255,255,.12)}
+.drawer-brand-mark{width:60px;height:60px;border-radius:14px;background:linear-gradient(135deg,var(--blue),var(--steel));display:flex;align-items:center;justify-content:center;margin:0 auto 12px}
+.drawer-brand-mark svg{width:32px;height:32px;stroke:#fff;fill:none;stroke-width:2}
+.drawer-brand-name{font-size:18px;font-weight:900;color:#fff;letter-spacing:1px}
+.drawer-brand-sub{font-size:11px;color:rgba(255,255,255,.5);margin-top:3px}
+.drawer-social{display:flex;justify-content:center;gap:12px;margin-bottom:22px}
+.drawer-soc{width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center}
+.drawer-soc svg{width:20px;height:20px;fill:#fff}
+.drawer-email{text-align:center;color:rgba(255,255,255,.6);font-size:12.5px;margin-bottom:20px;word-break:break-all}
+.drawer-cta{display:block;background:var(--blue);color:#fff;text-align:center;padding:14px;border-radius:50px;font-weight:800;font-size:15px}
+
+/* HERO */
+.hero{margin-top:64px;background:linear-gradient(150deg,rgba(8,41,66,.93) 0%,rgba(14,58,95,.88) 55%,rgba(27,108,168,.82) 100%),url("https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1200&q=80") center/cover no-repeat;padding:54px 20px 48px;color:#fff;position:relative;overflow:hidden}
+.hero-tag{display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);padding:6px 14px;border-radius:50px;font-size:12.5px;font-weight:700;margin-bottom:20px}
+.hero h1{font-size:35px;font-weight:900;line-height:1.2;margin-bottom:15px}
+.hero h1 em{color:var(--amber);font-style:normal;display:block}
+.hero-sub{font-size:15px;opacity:.85;line-height:1.8;margin-bottom:28px}
+.hero-btns{display:flex;flex-direction:column;gap:10px}
+.btn-amber{display:flex;align-items:center;justify-content:center;gap:8px;background:var(--amber);color:var(--navy-d);padding:15px 22px;border-radius:12px;font-size:16px;font-weight:800;box-shadow:0 5px 20px rgba(242,169,0,.4)}
+.btn-outline{display:flex;align-items:center;justify-content:center;gap:8px;background:rgba(255,255,255,.1);border:1.5px solid rgba(255,255,255,.25);color:#fff;padding:13px 22px;border-radius:12px;font-size:15px;font-weight:700}
+
+.stripe{height:4px;background:linear-gradient(90deg,var(--navy),var(--red))}
+
+/* TRUST */
+.trust{background:#fff;display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--bd)}
+.trust-i{padding:18px 8px;text-align:center;border-left:1px solid var(--bd)}
+.trust-i:last-child{border-left:none}
+.trust-n{font-size:19px;font-weight:900;color:var(--navy);display:block}
+.trust-l{font-size:11px;color:var(--gr);font-weight:600;margin-top:2px}
+
+/* SECTIONS */
+.sec{padding:46px 20px}
+.bg-w{background:#fff}
+.bg-l{background:var(--blue-l)}
+.sec-lbl{font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--blue);margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.sec-lbl::before{content:'';width:18px;height:3px;background:var(--blue);border-radius:2px;display:block}
+.sec h2{font-size:25px;font-weight:900;line-height:1.3;margin-bottom:9px}
+.sec-p{font-size:14.5px;color:var(--gr);line-height:1.85;margin-bottom:24px}
+
+/* WHAT IS - product intro */
+.prod-visual{border-radius:14px;overflow:hidden;margin-bottom:22px;position:relative}
+.prod-visual img{height:200px;object-fit:cover}
+.prod-caption{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(8,41,66,.85) 0%,transparent 100%);padding:24px 14px 13px;color:#fff;font-size:13.5px;font-weight:700}
+
+/* 5 INSULATIONS GRID */
+.ins-grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.ins{background:#fff;border:1.5px solid var(--bd);border-radius:14px;padding:18px 14px;text-align:center}
+.ins-ic{width:50px;height:50px;margin:0 auto 12px;border-radius:13px;background:var(--blue-l);border:1px solid rgba(27,108,168,.18);display:flex;align-items:center;justify-content:center}
+.ins-ic svg{width:26px;height:26px;stroke:var(--blue);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ins-t{font-size:15px;font-weight:800;margin-bottom:5px}
+.ins-d{font-size:12.5px;color:var(--gr);line-height:1.6}
+
+/* FEATURES (why us) - dark bg */
+.why-sec{position:relative;padding:50px 20px;color:#fff;overflow:hidden;background:linear-gradient(rgba(8,41,66,.92),rgba(8,41,66,.95)),url("https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=1200&q=80") center/cover no-repeat}
+.why-sec .sec-lbl{color:#7FB3D8}
+.why-sec .sec-lbl::before{background:#7FB3D8}
+.why-sec h2{color:#fff}
+.why-sec .sec-p{color:rgba(255,255,255,.6)}
+.feat{margin-bottom:22px;display:flex;gap:14px;align-items:flex-start}
+.feat-ic{width:44px;height:44px;flex-shrink:0;border-radius:11px;background:rgba(127,179,216,.15);border:1px solid rgba(127,179,216,.3);display:flex;align-items:center;justify-content:center}
+.feat-ic svg{width:22px;height:22px;stroke:#7FB3D8}
+.feat-name{font-size:16px;font-weight:800;color:#fff;margin-bottom:3px}
+.feat-desc{font-size:13.5px;color:rgba(255,255,255,.6);line-height:1.7}
+
+/* APPLICATIONS */
+.app-list{display:flex;flex-direction:column;gap:10px}
+.app-card{background:#fff;border:1.5px solid var(--bd);border-radius:14px;padding:16px;display:flex;align-items:flex-start;gap:13px}
+.app-ic{width:44px;height:44px;flex-shrink:0;border-radius:11px;background:var(--blue-l);display:flex;align-items:center;justify-content:center}
+.app-ic svg{width:22px;height:22px;stroke:var(--blue);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.app-name{font-size:15px;font-weight:800;margin-bottom:3px}
+.app-desc{font-size:13px;color:var(--gr);line-height:1.6}
+
+/* PROJECTS */
+.proj-grid{display:flex;flex-direction:column;gap:13px}
+.proj{background:#fff;border:1.5px solid var(--bd);border-radius:16px;overflow:hidden}
+.proj-img{height:170px;object-fit:cover;width:100%}
+.proj-body{padding:15px}
+.proj-name{font-size:15px;font-weight:800;margin-bottom:4px}
+.proj-loc{font-size:12.5px;color:var(--gr);display:flex;align-items:center;gap:5px}
+.proj-loc svg{width:13px;height:13px;stroke:var(--blue);fill:none;stroke-width:2}
+
+/* STEPS */
+.tl{position:relative}
+.tl::before{content:'';position:absolute;right:24px;top:26px;bottom:26px;width:2px;background:var(--bd);z-index:0}
+.tl-row{display:flex;align-items:flex-start;gap:14px;padding:12px 0;position:relative;z-index:1}
+.tl-n{width:46px;height:46px;flex-shrink:0;border-radius:50%;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:900;border:3px solid var(--bg);box-shadow:0 3px 10px rgba(27,108,168,.3)}
+.tl-t{font-size:15px;font-weight:800;margin-bottom:4px;padding-top:7px}
+.tl-d{font-size:13.5px;color:var(--gr);line-height:1.7}
+
+/* SPECS table */
+.specs{background:#fff;border:1.5px solid var(--bd);border-radius:14px;overflow:hidden}
+.spec-row{display:flex;justify-content:space-between;padding:13px 16px;border-bottom:1px solid var(--bd);font-size:14px}
+.spec-row:last-child{border-bottom:none}
+.spec-k{color:var(--gr);font-weight:600}
+.spec-v{color:var(--navy);font-weight:800}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:10px}
+.faq-item{background:#fff;border:1.5px solid var(--bd);border-radius:13px;overflow:hidden}
+.faq-q{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:16px 18px;cursor:pointer;font-size:15px;font-weight:800}
+.faq-q svg{width:18px;height:18px;stroke:var(--blue);fill:none;stroke-width:2.5;stroke-linecap:round;flex-shrink:0;transition:transform .3s}
+.faq-item.open .faq-q svg{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 18px}
+.faq-item.open .faq-a{max-height:320px;padding:0 18px 16px}
+.faq-a p{font-size:13.5px;color:var(--gr);line-height:1.8}
+
+/* QUOTE FORM */
+.send-btn{display:flex;align-items:center;justify-content:center;gap:8px;background:var(--blue);color:#fff;padding:16px 22px;border-radius:12px;font-size:16px;font-weight:800;cursor:pointer;border:none;font-family:'Tajawal',sans-serif;width:100%;box-shadow:0 5px 16px rgba(27,108,168,.3)}
+.send-form{display:none;margin-top:18px;background:var(--blue-l);border:1.5px solid rgba(27,108,168,.18);border-radius:16px;padding:20px 16px}
+.send-form.open{display:block}
+.form-lbl{font-size:15px;font-weight:800;color:var(--navy);margin-bottom:14px}
+.ff{background:#fff;border:1.5px solid var(--bd);border-radius:10px;padding:13px 15px;font-family:'Tajawal',sans-serif;font-size:15px;width:100%;color:var(--dk);margin-bottom:10px;outline:none}
+.ff:focus{border-color:var(--blue)}
+.sub-btn{display:flex;align-items:center;justify-content:center;gap:8px;background:#25D366;color:#fff;padding:14px 22px;border-radius:11px;font-size:15px;font-weight:800;width:100%;border:none;font-family:'Tajawal',sans-serif;cursor:pointer}
+.sub-btn svg{width:18px;height:18px;fill:#fff}
+
+/* VIDEO */
+.video-sec{position:relative;padding:50px 20px;background:var(--navy-d);overflow:hidden;text-align:center}
+.video-sec .sec-lbl{justify-content:center;color:#7FB3D8}
+.video-sec .sec-lbl::before{background:#7FB3D8}
+.video-sec h2{color:#fff;margin-bottom:10px}
+.video-sec .sec-p{color:rgba(255,255,255,.55);max-width:560px;margin:0 auto 26px}
+.video-frame{position:relative;width:100%;max-width:900px;margin:0 auto;border-radius:18px;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.5);border:1px solid rgba(255,255,255,.1);aspect-ratio:16/9}
+.video-frame video{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover;background:#000}
+
+/* CTA */
+.cta{background:linear-gradient(135deg,var(--navy-d),var(--blue));padding:44px 20px;text-align:center;color:#fff}
+.cta h2{font-size:23px;font-weight:900;margin-bottom:9px;line-height:1.3}
+.cta p{font-size:14.5px;opacity:.8;margin-bottom:24px}
+.btn-w{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--navy);padding:14px 28px;border-radius:12px;font-size:16px;font-weight:900;box-shadow:0 4px 14px rgba(0,0,0,.14)}
+.btn-w svg{width:20px;height:20px;fill:#25D366}
+
+/* MAP */
+.map-band{width:100%;height:300px;overflow:hidden;border-top:3px solid var(--blue);border-bottom:3px solid var(--blue)}
+.map-band iframe{width:100%;height:300px;border:0;display:block}
+
+/* CONTACT */
+.contact{background:#0a1721;padding:44px 20px}
+.contact h2{color:#fff;font-size:24px;font-weight:900;margin-bottom:7px}
+.contact-sub{color:rgba(255,255,255,.4);font-size:14px;margin-bottom:24px}
+.addr-t{font-size:11px;font-weight:800;color:rgba(255,255,255,.3);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:11px}
+.addr-list{display:flex;flex-direction:column;gap:9px;margin-bottom:22px}
+.addr-item{display:flex;align-items:flex-start;gap:9px;font-size:14px;color:rgba(255,255,255,.65)}
+.addr-item svg{width:15px;height:15px;stroke:#7FB3D8;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0;margin-top:4px}
+.soc-row{display:flex;gap:14px}
+.soc-c{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.1);border:1.5px solid rgba(255,255,255,.2)}
+.soc-c svg{width:22px;height:22px}
+
+/* FOOTER */
+footer{background:#060f16;padding:34px 20px;text-align:center;border-top:1px solid rgba(255,255,255,.05)}
+.ft-mark{width:60px;height:60px;border-radius:15px;background:linear-gradient(135deg,var(--blue),var(--steel));display:flex;align-items:center;justify-content:center;margin:0 auto 12px}
+.ft-mark svg{width:32px;height:32px;stroke:#fff;fill:none;stroke-width:2}
+.ft-brand{font-size:19px;font-weight:900;color:#fff;letter-spacing:1px;margin-bottom:3px}
+.ft-tag{font-size:12px;color:rgba(255,255,255,.3);margin-bottom:14px}
+.ft-info{font-size:11.5px;color:rgba(255,255,255,.25);line-height:2.2}
+.ft-info a{color:rgba(255,255,255,.4)}
+
+/* FLOAT */
+.fwa{position:fixed;bottom:20px;left:16px;z-index:998;width:54px;height:54px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 18px rgba(37,211,102,.5)}
+.fwa svg{width:26px;height:26px;fill:#fff}
+.totop{position:fixed;bottom:22px;right:18px;z-index:998;width:46px;height:46px;border-radius:50%;background:var(--blue);display:flex;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(27,108,168,.4);opacity:0;visibility:hidden;transition:.3s;cursor:pointer;border:none}
+.totop.show{opacity:1;visibility:visible}
+.totop svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+
+.fade{opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease}
+.fade.vis{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<noscript><div style="background:#C8102E;color:#fff;padding:12px;text-align:center">يرجى تفعيل JavaScript / Veuillez activer JavaScript</div></noscript>
+
+<!-- DRAWER -->
+<div class="drawer-overlay" id="drawerOverlay" onclick="closeDrawer()"></div>
+<aside class="drawer" id="drawer">
+  <button class="drawer-close" onclick="closeDrawer()"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+  <div class="drawer-brand">
+    <div class="drawer-brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4"/><path d="M9 9v.01M9 12v.01M9 15v.01M9 18v.01"/></svg></div>
+    <div class="drawer-brand-name">THERMOLOCK</div>
+    <div class="drawer-brand-sub">مواد البناء والعزل المتطورة</div>
+  </div>
+  <div class="drawer-social">
+    <a href="https://wa.me/22236585874" class="drawer-soc"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.554 4.122 1.523 5.851L0 24l6.293-1.506A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.002-1.366l-.36-.213-3.733.893.944-3.638-.233-.374A9.818 9.818 0 1112 21.818z"/></svg></a>
+    <a href="https://www.tiktok.com/@thermolock.mr" class="drawer-soc"><svg viewBox="0 0 24 24" fill="#fff"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.79 1.52V6.75a4.85 4.85 0 01-1.02-.06z"/></svg></a>
+    <a href="mailto:thermolock97@gmail.com" class="drawer-soc"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a>
+  </div>
+  <div class="drawer-email">thermolock97@gmail.com</div>
+  <a href="#contact" class="drawer-cta tr" onclick="closeDrawer()" data-ar="اتصل بنا" data-fr="Contactez-nous">اتصل بنا</a>
+</aside>
+
+<nav>
+  <div class="logo">
+    <div class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4"/></svg></div>
+    <div><div class="logo-name">THERMOLOCK</div><div class="logo-sub tr" data-ar="مواد البناء والعزل" data-fr="Matériaux de construction">مواد البناء والعزل</div></div>
+  </div>
+  <div class="nav-controls">
+    <button class="lang-btn" onclick="toggleLang()" id="langBtn">FR</button>
+    <button class="menu-btn" onclick="openDrawer()"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="fade">
+    <div class="hero-tag tr" data-ar="🇲🇷 صُنع لمناخ موريتانيا" data-fr="🇲🇷 Conçu pour le climat mauritanien">🇲🇷 صُنع لمناخ موريتانيا</div>
+    <h1><span class="tr" data-ar="ثيرمولوك" data-fr="THERMOLOCK">ثيرمولوك</span><br><em class="tr" data-ar="عزلٌ متكامل في منتج واحد" data-fr="L'isolation complète en un seul produit">عزلٌ متكامل في منتج واحد</em></h1>
+    <p class="hero-sub tr" data-ar="مادة بناء ثورية تجمع العزل الحراري والمائي والصوتي والناري في طبقة واحدة — من مواد طبيعية، سهلة التطبيق، ومعتمدة بمعايير عالمية." data-fr="Un matériau révolutionnaire combinant isolation thermique, hydrique, acoustique et anti-feu en une seule couche — d'origine naturelle, facile à appliquer, certifié aux normes internationales.">مادة بناء ثورية تجمع العزل الحراري والمائي والصوتي والناري في طبقة واحدة — من مواد طبيعية، سهلة التطبيق، ومعتمدة بمعايير عالمية.</p>
+    <div class="hero-btns">
+      <a href="#quote" class="btn-amber tr" data-ar="اطلب عرض سعر" data-fr="Demander un devis">اطلب عرض سعر</a>
+      <a href="#product" class="btn-outline tr" data-ar="تعرّف على المنتج" data-fr="Découvrir le produit">تعرّف على المنتج</a>
+    </div>
+  </div>
+</section>
+
+<div class="stripe"></div>
+
+<div class="trust">
+  <div class="trust-i"><span class="trust-n tr" data-ar="4 سنوات" data-fr="4 ans">4 سنوات</span><span class="trust-l tr" data-ar="خبرة في السوق" data-fr="d'expérience">خبرة في السوق</span></div>
+  <div class="trust-i"><span class="trust-n">A1</span><span class="trust-l tr" data-ar="تصنيف مقاومة النار" data-fr="Classe anti-feu">تصنيف مقاومة النار</span></div>
+  <div class="trust-i"><span class="trust-n tr" data-ar="5 في 1" data-fr="5 en 1">5 في 1</span><span class="trust-l tr" data-ar="أنواع عزل" data-fr="types d'isolation">أنواع عزل</span></div>
+</div>
+
+<!-- PRODUCT -->
+<section class="sec bg-w fade" id="product">
+  <div class="sec-lbl tr" data-ar="ما هو ثيرمولوك؟" data-fr="Qu'est-ce que THERMOLOCK ?">ما هو ثيرمولوك؟</div>
+  <h2 class="tr" data-ar="الحل الأمثل لبناء المستقبل" data-fr="La solution idéale pour bâtir l'avenir">الحل الأمثل لبناء المستقبل</h2>
+  <p class="sec-p tr" data-ar="ثيرمولوك مادة طلاء مركّبة خفيفة تعتمد على الإسمنت ومواد طبيعية (البيرلايت، الحجر البركاني، الفيرميكوليت). تُحضّر بالماء فقط وتُطبّق بسهولة على جميع الأسطح — داخلية وخارجية — لتوفّر عزلاً متكاملاً يدوم بعمر المبنى." data-fr="THERMOLOCK est un enduit composite léger à base de ciment et de minéraux naturels (perlite, pierre volcanique, vermiculite). Préparé uniquement avec de l'eau et facile à appliquer sur toutes les surfaces — intérieures et extérieures — pour une isolation complète qui dure toute la vie du bâtiment.">ثيرمولوك مادة طلاء مركّبة خفيفة تعتمد على الإسمنت ومواد طبيعية (البيرلايت، الحجر البركاني، الفيرميكوليت). تُحضّر بالماء فقط وتُطبّق بسهولة على جميع الأسطح — داخلية وخارجية — لتوفّر عزلاً متكاملاً يدوم بعمر المبنى.</p>
+  <div class="prod-visual fade">
+    <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=1000&q=80" alt="THERMOLOCK" decoding="async">
+    <div class="prod-caption tr" data-ar="مادة واحدة تُغني عن عدة طبقات عزل تقليدية" data-fr="Un seul produit remplace plusieurs couches d'isolation classiques">مادة واحدة تُغني عن عدة طبقات عزل تقليدية</div>
+  </div>
+  <div class="ins-grid">
+    <div class="ins fade"><div class="ins-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v8M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5S5 13 5 15a7 7 0 0 0 7 7z"/></svg></div><div class="ins-t tr" data-ar="عزل حراري" data-fr="Thermique">عزل حراري</div><div class="ins-d tr" data-ar="يقلّل الحرارة ويوفّر الطاقة" data-fr="Réduit la chaleur, économise l'énergie">يقلّل الحرارة ويوفّر الطاقة</div></div>
+    <div class="ins fade"><div class="ins-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg></div><div class="ins-t tr" data-ar="عزل مائي" data-fr="Hydrique">عزل مائي</div><div class="ins-d tr" data-ar="يحمي من تسرّب المياه والرطوبة" data-fr="Protège contre l'eau et l'humidité">يحمي من تسرّب المياه والرطوبة</div></div>
+    <div class="ins fade"><div class="ins-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg></div><div class="ins-t tr" data-ar="عزل صوتي" data-fr="Acoustique">عزل صوتي</div><div class="ins-d tr" data-ar="يمنع الضوضاء ويوفّر الهدوء" data-fr="Bloque le bruit, assure le calme">يمنع الضوضاء ويوفّر الهدوء</div></div>
+    <div class="ins fade"><div class="ins-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg></div><div class="ins-t tr" data-ar="مقاومة النار" data-fr="Anti-feu">مقاومة النار</div><div class="ins-d tr" data-ar="تصنيف A1 — أعلى درجات الأمان" data-fr="Classe A1 — sécurité maximale">تصنيف A1 — أعلى درجات الأمان</div></div>
+  </div>
+</section>
+
+<!-- VIDEO -->
+<section class="video-sec fade">
+  <div class="sec-lbl tr" data-ar="شاهد المنتج" data-fr="Voir le produit">شاهد المنتج</div>
+  <h2 class="tr" data-ar="ثيرمولوك على أرض الواقع" data-fr="THERMOLOCK en action">ثيرمولوك على أرض الواقع</h2>
+  <p class="sec-p tr" data-ar="من التطبيق إلى النتيجة النهائية — شاهد كيف يُحدث ثيرمولوك الفرق في مبانيكم." data-fr="De l'application au résultat final — découvrez comment THERMOLOCK fait la différence.">من التطبيق إلى النتيجة النهائية — شاهد كيف يُحدث ثيرمولوك الفرق في مبانيكم.</p>
+  <div class="video-frame">
+    <video controls muted playsinline preload="metadata" poster="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=1000&q=80">
+      <source src="https://videos.pexels.com/video-files/5956456/5956456-hd_1920_1080_30fps.mp4" type="video/mp4">
+      <p style="color:#fff;padding:20px">متصفحك لا يدعم تشغيل الفيديو.</p>
+    </video>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why-sec fade">
+  <div class="sec-lbl tr" data-ar="لماذا ثيرمولوك؟" data-fr="Pourquoi THERMOLOCK ?">لماذا ثيرمولوك؟</div>
+  <h2 class="tr" data-ar="مزايا تصنع الفرق" data-fr="Des avantages qui font la différence">مزايا تصنع الفرق</h2>
+  <p class="sec-p tr" data-ar="ليست مجرد مادة عزل — بل منظومة متكاملة توفّر الوقت والتكلفة وترفع جودة البناء." data-fr="Plus qu'un isolant — un système complet qui économise temps et coûts tout en améliorant la qualité.">ليست مجرد مادة عزل — بل منظومة متكاملة توفّر الوقت والتكلفة وترفع جودة البناء.</p>
+  <div class="feat fade">
+      <div class="feat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg></div>
+      <div class="feat-name">منتج واحد يغني عن عدة</div>
+      <div class="feat-desc">عزل وتسوية في عملية واحدة — يقلّل التكلفة ويسرّع العمل.</div>
+    </div>
+  <div class="feat fade">
+      <div class="feat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+      <div class="feat-name">تطبيق سريع وسهل</div>
+      <div class="feat-desc">يُخلط بالماء فقط ويُطبّق يدوياً أو بالآلة — يوفّر أجور العمالة.</div>
+    </div>
+  <div class="feat fade">
+      <div class="feat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+      <div class="feat-name">متانة بعمر المبنى</div>
+      <div class="feat-desc">لا يتشقّق ولا يتشوّه — يتمدّد وينكمش مع المبنى دون جسور حرارية.</div>
+    </div>
+  <div class="feat fade">
+      <div class="feat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 22a8 8 0 0 1 16 0M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM22 22a8 8 0 0 0-3-6.24"/></svg></div>
+      <div class="feat-name">صديق للبيئة</div>
+      <div class="feat-desc">مصنوع من مواد طبيعية خالية من المواد الضارة — بناء مستدام.</div>
+    </div>
+</section>
+
+<!-- APPLICATIONS -->
+<section class="sec bg-l fade">
+  <div class="sec-lbl tr" data-ar="مجالات الاستخدام" data-fr="Domaines d'application">مجالات الاستخدام</div>
+  <h2 class="tr" data-ar="يناسب كل مشاريعكم" data-fr="Adapté à tous vos projets">يناسب كل مشاريعكم</h2>
+  <p class="sec-p tr" data-ar="من المنازل إلى المنشآت الصناعية — ثيرمولوك يُطبّق على جميع الأسطح." data-fr="Des maisons aux installations industrielles — THERMOLOCK s'applique sur toutes les surfaces.">من المنازل إلى المنشآت الصناعية — ثيرمولوك يُطبّق على جميع الأسطح.</p>
+  <div class="app-list">
+    <div class="app-card fade"><div class="app-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div><div><div class="app-name tr" data-ar="المنازل والفلل" data-fr="Maisons et villas">المنازل والفلل</div><div class="app-desc tr" data-ar="عزل الجدران والأسطح للمباني الجديدة والقديمة." data-fr="Isolation des murs et toits, neufs ou anciens.">عزل الجدران والأسطح للمباني الجديدة والقديمة.</div></div></div>
+    <div class="app-card fade"><div class="app-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6v6H9z"/></svg></div><div><div class="app-name tr" data-ar="المباني التجارية" data-fr="Bâtiments commerciaux">المباني التجارية</div><div class="app-desc tr" data-ar="حلول عزل للمكاتب والمحلات والمجمّعات." data-fr="Solutions pour bureaux, magasins et complexes.">حلول عزل للمكاتب والمحلات والمجمّعات.</div></div></div>
+    <div class="app-card fade"><div class="app-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h20M4 20V8l8-5 8 5v12M9 20v-6h6v6"/></svg></div><div><div class="app-name tr" data-ar="المنشآت الصناعية" data-fr="Installations industrielles">المنشآت الصناعية</div><div class="app-desc tr" data-ar="عزل المصانع والمنشآت ذات متطلبات الأمان العالية." data-fr="Usines et structures à haute exigence de sécurité.">عزل المصانع والمنشآت ذات متطلبات الأمان العالية.</div></div></div>
+    <div class="app-card fade"><div class="app-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14M9 22V12h6v10"/></svg></div><div><div class="app-name tr" data-ar="الترميم والتجديد" data-fr="Rénovation">الترميم والتجديد</div><div class="app-desc tr" data-ar="إعادة تأهيل المباني القديمة بكفاءة عالية." data-fr="Réhabilitation efficace des bâtiments anciens.">إعادة تأهيل المباني القديمة بكفاءة عالية.</div></div></div>
+  </div>
+</section>
+
+<div class="stripe"></div>
+
+<!-- PROJECTS -->
+<section class="sec bg-w fade">
+  <div class="sec-lbl tr" data-ar="أعمالنا" data-fr="Nos réalisations">أعمالنا</div>
+  <h2 class="tr" data-ar="مشاريع أنجزناها" data-fr="Projets réalisés">مشاريع أنجزناها</h2>
+  <p class="sec-p tr" data-ar="نماذج من المباني التي طبّقنا فيها ثيرمولوك في موريتانيا." data-fr="Exemples de bâtiments où THERMOLOCK a été appliqué en Mauritanie.">نماذج من المباني التي طبّقنا فيها ثيرمولوك في موريتانيا.</p>
+  <div class="proj-grid">
+    <div class="proj fade"><img class="proj-img" src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=75" alt="" decoding="async"><div class="proj-body"><div class="proj-name tr" data-ar="مبنى سكني — نواكشوط" data-fr="Immeuble résidentiel — Nouakchott">مبنى سكني — نواكشوط</div><div class="proj-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span class="tr" data-ar="عزل حراري ومائي كامل" data-fr="Isolation thermique et hydrique complète">عزل حراري ومائي كامل</span></div></div></div>
+    <div class="proj fade"><img class="proj-img" src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=800&q=75" alt="" decoding="async"><div class="proj-body"><div class="proj-name tr" data-ar="ترميم فيلا — نواكشوط" data-fr="Rénovation villa — Nouakchott">ترميم فيلا — نواكشوط</div><div class="proj-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span class="tr" data-ar="إعادة تأهيل الواجهات" data-fr="Réhabilitation des façades">إعادة تأهيل الواجهات</span></div></div></div>
+    <div class="proj fade"><img class="proj-img" src="https://images.unsplash.com/photo-1590725140246-20acdee442be?w=800&q=75" alt="" decoding="async"><div class="proj-body"><div class="proj-name tr" data-ar="منشأة تجارية" data-fr="Établissement commercial">منشأة تجارية</div><div class="proj-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span class="tr" data-ar="عزل صوتي وحراري" data-fr="Isolation acoustique et thermique">عزل صوتي وحراري</span></div></div></div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="sec bg-l fade">
+  <div class="sec-lbl tr" data-ar="كيف نعمل؟" data-fr="Comment ça marche ?">كيف نعمل؟</div>
+  <h2 class="tr" data-ar="من التواصل إلى التنفيذ" data-fr="Du contact à la réalisation">من التواصل إلى التنفيذ</h2>
+  <p class="sec-p tr" data-ar="خطوات واضحة لتطبيق ثيرمولوك في مشروعك." data-fr="Des étapes claires pour appliquer THERMOLOCK à votre projet.">خطوات واضحة لتطبيق ثيرمولوك في مشروعك.</p>
+  <div class="tl">
+    <div class="tl-row fade"><div class="tl-n">1</div><div><div class="tl-t tr" data-ar="تواصل معنا" data-fr="Contactez-nous">تواصل معنا</div><div class="tl-d tr" data-ar="أرسل تفاصيل مشروعك عبر الواتساب أو نموذج طلب العرض." data-fr="Envoyez les détails de votre projet via WhatsApp ou le formulaire.">أرسل تفاصيل مشروعك عبر الواتساب أو نموذج طلب العرض.</div></div></div>
+    <div class="tl-row fade"><div class="tl-n">2</div><div><div class="tl-t tr" data-ar="معاينة وتقدير" data-fr="Évaluation et devis">معاينة وتقدير</div><div class="tl-d tr" data-ar="نعاين المساحات ونقدّم لك عرض سعر واضح ومفصّل." data-fr="Nous évaluons les surfaces et fournissons un devis détaillé.">نعاين المساحات ونقدّم لك عرض سعر واضح ومفصّل.</div></div></div>
+    <div class="tl-row fade"><div class="tl-n">3</div><div><div class="tl-t tr" data-ar="التطبيق الاحترافي" data-fr="Application professionnelle">التطبيق الاحترافي</div><div class="tl-d tr" data-ar="فريق متخصص يطبّق ثيرمولوك بأعلى معايير الجودة." data-fr="Une équipe spécialisée applique THERMOLOCK avec la plus haute qualité.">فريق متخصص يطبّق ثيرمولوك بأعلى معايير الجودة.</div></div></div>
+    <div class="tl-row fade"><div class="tl-n">4</div><div><div class="tl-t tr" data-ar="التسليم والضمان" data-fr="Livraison et garantie">التسليم والضمان</div><div class="tl-d tr" data-ar="نسلّم المشروع بعزل يدوم بعمر المبنى." data-fr="Nous livrons un projet avec une isolation qui dure toute la vie du bâtiment.">نسلّم المشروع بعزل يدوم بعمر المبنى.</div></div></div>
+  </div>
+</section>
+
+<!-- SPECS -->
+<section class="sec bg-w fade">
+  <div class="sec-lbl tr" data-ar="المواصفات التقنية" data-fr="Spécifications techniques">المواصفات التقنية</div>
+  <h2 class="tr" data-ar="بيانات المنتج" data-fr="Données du produit">بيانات المنتج</h2>
+  <p class="sec-p tr" data-ar="مواصفات معتمدة بمعايير دولية." data-fr="Spécifications certifiées aux normes internationales.">مواصفات معتمدة بمعايير دولية.</p>
+  <div class="specs">
+    <div class="spec-row"><span class="spec-k tr" data-ar="التركيبة" data-fr="Composition">التركيبة</span><span class="spec-v tr" data-ar="بيرلايت + حجر بركاني + إسمنت" data-fr="Perlite + pierre volcanique + ciment">بيرلايت + حجر بركاني + إسمنت</span></div>
+    <div class="spec-row"><span class="spec-k tr" data-ar="التعبئة" data-fr="Emballage">التعبئة</span><span class="spec-v tr" data-ar="أكياس 25 كغ" data-fr="Sacs de 25 kg">أكياس 25 كغ</span></div>
+    <div class="spec-row"><span class="spec-k tr" data-ar="التحضير" data-fr="Préparation">التحضير</span><span class="spec-v tr" data-ar="بالماء فقط" data-fr="Avec de l'eau seulement">بالماء فقط</span></div>
+    <div class="spec-row"><span class="spec-k tr" data-ar="مقاومة النار" data-fr="Résistance au feu">مقاومة النار</span><span class="spec-v">A1 (TSE · ASTM · GOST)</span></div>
+    <div class="spec-row"><span class="spec-k tr" data-ar="التطبيق" data-fr="Application">التطبيق</span><span class="spec-v tr" data-ar="يدوي أو آلي" data-fr="Manuel ou mécanique">يدوي أو آلي</span></div>
+  </div>
+</section>
+
+<!-- QUOTE FORM -->
+<section class="sec bg-l fade" id="quote">
+  <div class="sec-lbl tr" data-ar="اطلب عرض سعر" data-fr="Demander un devis">اطلب عرض سعر</div>
+  <h2 class="tr" data-ar="ابدأ مشروعك الآن" data-fr="Démarrez votre projet">ابدأ مشروعك الآن</h2>
+  <p class="sec-p tr" data-ar="أرسل تفاصيل مشروعك وسنعدّ لك عرض سعر مناسب." data-fr="Envoyez les détails de votre projet et recevez un devis adapté.">أرسل تفاصيل مشروعك وسنعدّ لك عرض سعر مناسب.</p>
+  <button class="send-btn" id="sendBtn" onclick="toggleForm()"><span class="tr" data-ar="اطلب عرض سعر" data-fr="Demander un devis">اطلب عرض سعر</span></button>
+  <div class="send-form" id="sendForm">
+    <div class="form-lbl tr" data-ar="أدخل بيانات مشروعك" data-fr="Saisissez les détails du projet">أدخل بيانات مشروعك</div>
+    <input class="ff" placeholder="الاسم الكامل" id="fn" data-ar-ph="الاسم الكامل" data-fr-ph="Nom complet">
+    <input class="ff" placeholder="نوع المشروع (منزل، فيلا، منشأة...)" id="ft" data-ar-ph="نوع المشروع (منزل، فيلا، منشأة...)" data-fr-ph="Type de projet">
+    <input class="ff" placeholder="المساحة التقريبية (م²)" id="fa" data-ar-ph="المساحة التقريبية (م²)" data-fr-ph="Surface approximative (m²)">
+    <input class="ff" placeholder="المدينة" id="fc" data-ar-ph="المدينة" data-fr-ph="Ville">
+    <button class="sub-btn" onclick="sendWA()"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.554 4.122 1.523 5.851L0 24l6.293-1.506A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.002-1.366l-.36-.213-3.733.893.944-3.638-.233-.374A9.818 9.818 0 1112 21.818z"/></svg><span class="tr" data-ar="إرسال عبر واتساب" data-fr="Envoyer via WhatsApp">إرسال عبر واتساب</span></button>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec bg-w fade">
+  <div class="sec-lbl tr" data-ar="أسئلة شائعة" data-fr="Questions fréquentes">أسئلة شائعة</div>
+  <h2 class="tr" data-ar="إجابات على أهم الأسئلة" data-fr="Réponses aux questions clés">إجابات على أهم الأسئلة</h2>
+  <p class="sec-p tr" data-ar="كل ما تحتاج معرفته عن ثيرمولوك." data-fr="Tout ce que vous devez savoir sur THERMOLOCK.">كل ما تحتاج معرفته عن ثيرمولوك.</p>
+  <div class="faq-list">
+    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="tr" data-ar="هل ثيرمولوك يناسب المباني القديمة؟" data-fr="THERMOLOCK convient-il aux anciens bâtiments ?">هل ثيرمولوك يناسب المباني القديمة؟</span><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div><div class="faq-a"><p class="tr" data-ar="نعم، يُطبّق على المباني الجديدة والقديمة، الداخلية والخارجية، على مختلف الأسطح (طوب، خرسانة، بلوك)." data-fr="Oui, il s'applique sur les bâtiments neufs et anciens, intérieurs et extérieurs, sur diverses surfaces (brique, béton, parpaing).">نعم، يُطبّق على المباني الجديدة والقديمة، الداخلية والخارجية، على مختلف الأسطح (طوب، خرسانة، بلوك).</p></div></div>
+    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="tr" data-ar="كم يوفّر من الطاقة؟" data-fr="Combien d'énergie économise-t-il ?">كم يوفّر من الطاقة؟</span><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div><div class="faq-a"><p class="tr" data-ar="بفضل العزل الحراري العالي، يقلّل استهلاك التكييف والتدفئة بشكل ملحوظ، مما يوفّر في فواتير الطاقة." data-fr="Grâce à sa haute isolation thermique, il réduit nettement la consommation de climatisation et de chauffage.">بفضل العزل الحراري العالي، يقلّل استهلاك التكييف والتدفئة بشكل ملحوظ، مما يوفّر في فواتير الطاقة.</p></div></div>
+    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="tr" data-ar="هل التطبيق صعب؟" data-fr="L'application est-elle difficile ?">هل التطبيق صعب؟</span><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div><div class="faq-a"><p class="tr" data-ar="لا، يُخلط بالماء فقط ويُطبّق يدوياً أو بالآلة. عملية واحدة للعزل والتسوية معاً توفّر الوقت والتكلفة." data-fr="Non, il se mélange avec de l'eau et s'applique à la main ou à la machine. Une seule opération pour isoler et niveler.">لا، يُخلط بالماء فقط ويُطبّق يدوياً أو بالآلة. عملية واحدة للعزل والتسوية معاً توفّر الوقت والتكلفة.</p></div></div>
+    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="tr" data-ar="هل هو آمن وصديق للبيئة؟" data-fr="Est-il sûr et écologique ?">هل هو آمن وصديق للبيئة؟</span><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div><div class="faq-a"><p class="tr" data-ar="نعم، مصنوع من مواد طبيعية خالية من المواد الضارة، وحاصل على تصنيف A1 لمقاومة النار — أعلى درجات الأمان." data-fr="Oui, fait de matériaux naturels sans substances nocives, avec classe A1 anti-feu — sécurité maximale.">نعم، مصنوع من مواد طبيعية خالية من المواد الضارة، وحاصل على تصنيف A1 لمقاومة النار — أعلى درجات الأمان.</p></div></div>
+  </div>
+</section>
+
+<div class="cta fade">
+  <h2 class="tr" data-ar="ابنِ بذكاء — ابنِ مع ثيرمولوك" data-fr="Construisez intelligemment — avec THERMOLOCK">ابنِ بذكاء — ابنِ مع ثيرمولوك</h2>
+  <p class="tr" data-ar="تواصل معنا الآن للحصول على استشارة وعرض سعر" data-fr="Contactez-nous pour une consultation et un devis">تواصل معنا الآن للحصول على استشارة وعرض سعر</p>
+  <a href="https://wa.me/22236585874" class="btn-w"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.554 4.122 1.523 5.851L0 24l6.293-1.506A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.002-1.366l-.36-.213-3.733.893.944-3.638-.233-.374A9.818 9.818 0 1112 21.818z"/></svg><span class="tr" data-ar="تواصل عبر واتساب" data-fr="Contactez via WhatsApp">تواصل عبر واتساب</span></a>
+</div>
+
+<div class="map-band">
+  <iframe title="موقع ثيرمولوك" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-16.05%2C18.05%2C-15.90%2C18.13&amp;layer=mapnik&amp;marker=18.0858%2C-15.9785"></iframe>
+</div>
+
+<section class="contact fade" id="contact">
+  <div class="sec-lbl tr" data-ar="تواصل معنا" data-fr="Contact" style="color:rgba(255,255,255,.3)">تواصل معنا</div>
+  <h2 class="tr" data-ar="نحن هنا لخدمتكم" data-fr="Nous sommes à votre service">نحن هنا لخدمتكم</h2>
+  <p class="contact-sub tr" data-ar="فريقنا جاهز للإجابة على استفساراتكم وتقديم أفضل الحلول." data-fr="Notre équipe est prête à répondre à vos questions.">فريقنا جاهز للإجابة على استفساراتكم وتقديم أفضل الحلول.</p>
+  <div class="addr-t tr" data-ar="معلومات التواصل" data-fr="Coordonnées">معلومات التواصل</div>
+  <div class="addr-list">
+    <div class="addr-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span class="tr" data-ar="نواكشوط — موريتانيا" data-fr="Nouakchott — Mauritanie">نواكشوط — موريتانيا</span></div>
+    <div class="addr-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span dir="ltr">+222 36 58 58 74</span></div>
+    <div class="addr-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><span>thermolock97@gmail.com</span></div>
+  </div>
+  <div class="soc-row">
+    <a href="https://wa.me/22236585874" class="soc-c"><svg viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.554 4.122 1.523 5.851L0 24l6.293-1.506A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.002-1.366l-.36-.213-3.733.893.944-3.638-.233-.374A9.818 9.818 0 1112 21.818z"/></svg></a>
+    <a href="https://www.tiktok.com/@thermolock.mr" class="soc-c"><svg viewBox="0 0 24 24" fill="#fff"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.79 1.52V6.75a4.85 4.85 0 01-1.02-.06z"/></svg></a>
+    <a href="mailto:thermolock97@gmail.com" class="soc-c"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a>
+  </div>
+</section>
+
+<footer>
+  <div class="ft-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4"/></svg></div>
+  <div class="ft-brand">THERMOLOCK</div>
+  <div class="ft-tag tr" data-ar="مواد البناء والعزل المتطورة" data-fr="Matériaux de construction et d'isolation">مواد البناء والعزل المتطورة</div>
+  <div class="ft-info">
+    <span class="tr" data-ar="نواكشوط — موريتانيا" data-fr="Nouakchott — Mauritanie">نواكشوط — موريتانيا</span><br>
+    <a href="mailto:thermolock97@gmail.com">thermolock97@gmail.com</a><br>
+    © 2026 THERMOLOCK. All Rights Reserved.
+  </div>
+</footer>
+
+<a href="https://wa.me/22236585874" class="fwa"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.554 4.122 1.523 5.851L0 24l6.293-1.506A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.002-1.366l-.36-.213-3.733.893.944-3.638-.233-.374A9.818 9.818 0 1112 21.818z"/></svg></a>
+<button class="totop" id="toTop" onclick="window.scrollTo({top:0,behavior:'smooth'})"><svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg></button>
+
+<script>
+function sw(b,id){}
+function toggleForm(){var f=document.getElementById('sendForm');f.classList.toggle('open');}
+function sendWA(){var n=document.getElementById('fn').value.trim(),t=document.getElementById('ft').value.trim(),a=document.getElementById('fa').value.trim(),c=document.getElementById('fc').value.trim();if(!n||!t){alert('يرجى ملء الاسم ونوع المشروع');return;}window.open('https://wa.me/22236585874?text='+encodeURIComponent('مرحباً، أريد طلب عرض سعر لمنتج ثيرمولوك\nالاسم: '+n+'\nنوع المشروع: '+t+'\nالمساحة: '+a+'\nالمدينة: '+c),'_blank');}
+function toggleFaq(el){el.parentElement.classList.toggle('open');}
+function openDrawer(){document.getElementById('drawer').classList.add('open');document.getElementById('drawerOverlay').classList.add('open');}
+function closeDrawer(){document.getElementById('drawer').classList.remove('open');document.getElementById('drawerOverlay').classList.remove('open');}
+var currentLang='ar';
+function applyLang(lang){
+  document.querySelectorAll('.tr').forEach(function(el){var t=el.getAttribute('data-'+lang);if(t!==null)el.textContent=t;});
+  document.querySelectorAll('[data-'+lang+'-ph]').forEach(function(el){el.placeholder=el.getAttribute('data-'+lang+'-ph');});
+  document.getElementById('langBtn').textContent=lang==='ar'?'FR':'ع';
+  currentLang=lang;
+}
+function toggleLang(){applyLang(currentLang==='ar'?'fr':'ar');}
+window.addEventListener('scroll',function(){var b=document.getElementById('toTop');if(window.scrollY>400)b.classList.add('show');else b.classList.remove('show');});
+try{
+  var obs=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting)x.target.classList.add('vis');});},{threshold:0.06});
+  document.querySelectorAll('.fade').forEach(function(el){obs.observe(el);});
+}catch(e){console.warn(e);}
+</script>
+</body>
+</html>
